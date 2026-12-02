@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Exportação de conversa WhatsApp enviada pelo responsável pelo projeto",
   "privacy": "Somente grafias de Odù e evidências mínimas. Nenhuma mensagem pessoal, telefone, endereço, mídia ou conteúdo integral da conversa foi incluído.",
-  "editorial_rule": "Preservar a grafia digitada. A forma normalizada é apenas uma hipótese de correspondência e não substitui a validação da mãe de santo nem a conferência no livro Dice Ifá — Assim disse Ifá.",
+  "editorial_rule": "Preservar a grafia digitada. As equivalências confirmadas pelo responsável pelo projeto são registradas como aliases de busca; a validação contra a obra Dice Ifá — Assim disse Ifá permanece uma etapa editorial separada.",
   "entries": [
     {
       "id": "odiyeku",
@@ -223,31 +223,38 @@
       ],
       "normalized_candidate": "Odi + Osá",
       "book_match_status": "to_check",
-      "confirmation": "A resposta foi intitulada ODISÁ (ODI + OSÁ).",
-      "evidence_date": "2026-11-20",
-      "confidence": "high"
+      "confirmation": "Confirmação direta do responsável pelo projeto: Odisá é uma correspondência confirmada; Odigbe é outro Odù distinto, correspondente ao pedido anteriormente registrado como Obedi.",
+      "evidence_date": "2026-11-20; confirmação adicional em 2026-12-02",
+      "confidence": "confirmed_by_project_owner"
     },
     {
-      "id": "obedi",
+      "id": "odigbe",
       "written_forms": [
+        "Obedi",
+        "Odigbe"
+      ],
+      "normalized_candidate": "Odigbe",
+      "additional_forms": [
         "Obedi"
       ],
-      "normalized_candidate": null,
-      "book_match_status": "unresolved",
-      "confirmation": "Rosa pediu Odisá e Obedi na mesma mensagem. Bismark respondeu com ODISÁ e depois ODIGBE; não é possível provar apenas pelo texto qual resposta corresponde a Obedi.",
-      "evidence_date": "2026-11-20",
-      "confidence": "low"
+      "book_match_status": "to_check",
+      "confirmation": "Confirmação direta do responsável pelo projeto: o pedido registrado como Obedi correspondia a Odigbe. Manter ambas as grafias para pesquisa, sem fundir com Odisá.",
+      "evidence_date": "2026-11-20; confirmação adicional em 2026-12-02",
+      "confidence": "confirmed_by_project_owner"
     },
     {
-      "id": "ikabara-repeat",
+      "id": "ofunlogbe",
       "written_forms": [
-        "Ikabara"
+        "Ofumobe"
       ],
-      "normalized_candidate": "Iká + Obàrà (Ika Obara)",
+      "normalized_candidate": "Ofunlogbe",
+      "additional_forms": [
+        "Ofunlogbe"
+      ],
       "book_match_status": "to_check",
-      "confirmation": "Na solicitação de 2026-12-02, a resposta foi intitulada ÌKÁ ÒBÀRÀ (IKA OBARA).",
-      "evidence_date": "2026-12-02",
-      "confidence": "high"
+      "confirmation": "Confirmação direta do responsável pelo projeto: Ofumobe corresponde a Ofunlogbe.",
+      "evidence_date": "confirmação adicional em 2026-12-02",
+      "confidence": "confirmed_by_project_owner"
     }
   ],
   "limitations": [
