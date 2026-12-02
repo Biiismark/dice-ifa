@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "source": "Exportação de conversa WhatsApp enviada pelo responsável pelo projeto",
+  "privacy": "Somente grafias de Odù e evidências mínimas. Nenhuma mensagem pessoal, telefone, endereço, mídia ou conteúdo integral da conversa foi incluído.",
+  "editorial_rule": "Preservar a grafia digitada. A forma normalizada é apenas uma hipótese de correspondência e não substitui a validação da mãe de santo nem a conferência no livro Dice Ifá — Assim disse Ifá.",
+  "entries": [
+    {
+      "id": "odiyeku",
+      "written_forms": [
+        "ODIYEKÚ"
+      ],
+      "normalized_candidate": "Odi + Oyeku",
+      "book_match_status": "to_check",
+      "confirmation": "A pessoa responsável perguntou se era ODIYEKÚ e Rosa respondeu 'Sim'.",
+      "evidence_date": "2023-06-09",
+      "confidence": "high"
+    },
+    {
+      "id": "ofunyeku",
+      "written_forms": [
+        "Ofumyeku"
+      ],
+      "normalized_candidate": "Ofun + Oyeku",
+      "book_match_status": "to_check",
+      "confirmation": "Rosa solicitou a consulta e recebeu resumo com o título OFUNYEKU.",
+      "evidence_date": "2025-12-06",
+      "confidence": "high"
+    },
+    {
+      "id": "irososa",
+      "written_forms": [
+        "Irososá"
+      ],
+      "normalized_candidate": "Iroso + Osá",
+      "book_match_status": "to_check",
+      "confirmation": "Rosa nomeou o Odù; a resposta seguinte foi intitulada IROSOSÁ.",
+      "evidence_date": "2025-12-06",
+      "confidence": "high"
+    },
+    {
+      "id": "ikabara",
+      "written_forms": [
+        "Ikabara"
+      ],
+      "normalized_candidate": "Iká + Obàrà (Ika Obara)",
+      "book_match_status": "to_check",
+      "confirmation": "Aparece em dezembro de 2025 e novamente em dezembro de 2026; na resposta de 2026 foi grafado ÌKÁ ÒBÀRÀ.",
+      "evidence_date": "2025-12-27; 2026-12-02",
+      "confidence": "high"
+    },
+    {
+      "id": "ikaobe",
+      "written_forms": [
+        "Ikaobe"
+      ],
+      "normalized_candidate": "Iká + Ogbe (Ika Ogbe)",
+      "book_match_status": "to_check",
+      "confirmation": "Rosa digitou Ikaobe; a resposta seguinte identificou IKA OGBE (IKALOBE).",
+      "evidence_date": "2025-12-27",
+      "confidence": "high"
+    },
+    {
+      "id": "ogbewonrin",
+      "written_forms": [
+        "Ogbewónrin"
+      ],
+      "normalized_candidate": "Ogbe + Owonrin",
+      "book_match_status": "to_check",
+      "confirmation": "Rosa digitou a forma e recebeu resposta intitulada OGBEWÓNRIN.",
+      "evidence_date": "2026-01-04",
+      "confidence": "high"
+    },
+    {
+      "id": "ofunbara",
+      "written_forms": [
+        "Ofumbara"
+      ],
+      "normalized_candidate": "Ofun + Obara (provisório)",
+      "book_match_status": "to_check",
+      "confirmation": "Rosa digitou Ofumbara e Osafum na mesma solicitação; a resposta posterior tratou Ofunbará e Osáfun. Associação individual precisa de confirmação.",
+      "evidence_date": "2026-04-01",
+      "confidence": "medium"
+    },
+    {
+      "id": "osafun",
+      "written_forms": [
+        "Osafum"
+      ],
+      "normalized_candidate": "Osá + Ofun (Osáfun)",
+      "book_match_status": "to_check",
+      "confirmation": "Grafia de Rosa; a resposta de 14/04 foi intitulada OSAFUN (Osá + Ofun).",
+      "evidence_date": "2026-04-01; 2026-04-14",
+      "confidence": "high"
+    },
+    {
+      "id": "oxeiwori",
+      "written_forms": [
+        "Oxeiwori"
+      ],
+      "normalized_candidate": "Oxe + Iwori",
+      "book_match_status": "to_check",
+      "confirmation": "Rosa digitou a forma; a resposta foi intitulada OXEIWORI.",
+      "evidence_date": "2026-04-10",
+      "confidence": "high"
+    },
+    {
+      "id": "oyekufun",
+      "written_forms": [
+        "Oyekufun"
+      ],
+      "normalized_candidate": "Oyeku + Ofun",
+      "book_match_status": "to_check",
+      "confirmation": "Rosa confirmou com 'Sim' após receber imagens de referência; a resposta nomeou OYEKUFUN (OYEKUBEFUN).",
+      "evidence_date": "2026-04-13",
+      "confidence": "high"
+    },
+    {
+      "id": "osameji",
+      "written_forms": [
+        "Osamege"
+      ],
+      "normalized_candidate": "Osá Meji (hipótese)",
+      "book_match_status": "to_check",
+      "confirmation": "A resposta de Bismark passou a tratar Osá Meji. Não há confirmação textual explícita da equivalência pela Rosa.",
+      "evidence_date": "2026-05-05; 2026-10-24",
+      "confidence": "medium"
+    },
+    {
+      "id": "ofunowonrin",
+      "written_forms": [
+        "Ofumworim"
+      ],
+      "normalized_candidate": "Ofun Òwónrín",
+      "additional_forms": [
+        "Ofun Worin",
+        "Ofun Worim"
+      ],
+      "book_match_status": "to_check",
+      "confirmation": "A resposta escreveu Ofun Òwónrín e registrou Ofun Worin / Ofun Worim como formas alternativas.",
+      "evidence_date": "2026-06-27",
+      "confidence": "high"
+    },
+    {
+      "id": "ogundabara",
+      "written_forms": [
+        "Ogundabara"
+      ],
+      "normalized_candidate": "Ogunda + Obara",
+      "book_match_status": "to_check",
+      "confirmation": "Rosa digitou a forma; a resposta seguinte usou OGUNDABARA.",
+      "evidence_date": "2026-07-15",
+      "confidence": "high"
+    },
+    {
+      "id": "osaobe",
+      "written_forms": [
+        "Osaobe"
+      ],
+      "normalized_candidate": "Osá + Ogbe (hipótese)",
+      "additional_forms": [
+        "Osálogbé"
+      ],
+      "book_match_status": "to_check",
+      "confirmation": "Rosa digitou Osaobe; a resposta seguinte começou com Osálogbé. A equivalência precisa ser confirmada, não presumida.",
+      "evidence_date": "2026-07-17",
+      "confidence": "medium"
+    },
+    {
+      "id": "irosokaran",
+      "written_forms": [
+        "Iroso karan"
+      ],
+      "normalized_candidate": "Irosun + Okanran",
+      "additional_forms": [
+        "Irosokanan",
+        "Irosokaran"
+      ],
+      "book_match_status": "to_check",
+      "confirmation": "A resposta explicitou Iroso Karan — Irosun Okanran e registrou Irosokanan/Irosokaran como formas no PDF.",
+      "evidence_date": "2026-08-09",
+      "confidence": "high"
+    },
+    {
+      "id": "iworimeji",
+      "written_forms": [
+        "Iworim mege"
+      ],
+      "normalized_candidate": "Iwori Meji (hipótese)",
+      "book_match_status": "to_check",
+      "confirmation": "A resposta foi intitulada IWORI MEJI (IWORI + IWORI); não há confirmação textual explícita da equivalência pela Rosa.",
+      "evidence_date": "2026-08-10",
+      "confidence": "medium"
+    },
+    {
+      "id": "osabara",
+      "written_forms": [
+        "Osabara"
+      ],
+      "normalized_candidate": "Osá + Obara",
+      "book_match_status": "to_check",
+      "confirmation": "A resposta foi intitulada OSÁBARA (OSÁ + OBARA).",
+      "evidence_date": "2026-09-07",
+      "confidence": "high"
+    },
+    {
+      "id": "ogbefun",
+      "written_forms": [
+        "Ogbefum"
+      ],
+      "normalized_candidate": "Ogbe + Ofun (a conferir no livro)",
+      "additional_forms": [
+        "Ogbefun"
+      ],
+      "book_match_status": "to_check",
+      "confirmation": "Rosa digitou Ogbefum; a resposta foi intitulada OGBEFUN.",
+      "evidence_date": "2026-10-24",
+      "confidence": "high"
+    },
+    {
+      "id": "odisá",
+      "written_forms": [
+        "Odisá"
+      ],
+      "normalized_candidate": "Odi + Osá",
+      "book_match_status": "to_check",
+      "confirmation": "A resposta foi intitulada ODISÁ (ODI + OSÁ).",
+      "evidence_date": "2026-11-20",
+      "confidence": "high"
+    },
+    {
+      "id": "obedi",
+      "written_forms": [
+        "Obedi"
+      ],
+      "normalized_candidate": null,
+      "book_match_status": "unresolved",
+      "confirmation": "Rosa pediu Odisá e Obedi na mesma mensagem. Bismark respondeu com ODISÁ e depois ODIGBE; não é possível provar apenas pelo texto qual resposta corresponde a Obedi.",
+      "evidence_date": "2026-11-20",
+      "confidence": "low"
+    },
+    {
+      "id": "ikabara-repeat",
+      "written_forms": [
+        "Ikabara"
+      ],
+      "normalized_candidate": "Iká + Obàrà (Ika Obara)",
+      "book_match_status": "to_check",
+      "confirmation": "Na solicitação de 2026-12-02, a resposta foi intitulada ÌKÁ ÒBÀRÀ (IKA OBARA).",
+      "evidence_date": "2026-12-02",
+      "confidence": "high"
+    }
+  ],
+  "limitations": [
+    "Áudios e imagens omitidos no arquivo exportado não puderam ser interpretados; podem conter outras grafias ou confirmações.",
+    "A conversa contém mensagens de Odù sem uma confirmação textual explícita.",
+    "Nenhuma equivalência foi considerada validada contra o livro até a conferência editorial."
+  ]
+}
