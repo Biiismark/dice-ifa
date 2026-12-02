@@ -1,0 +1,2 @@
+# Dados editoriais
+O catálogo público será populado após conferência dos registros. O script scripts/extract-book-inventory.py gera uma lista preliminar de cabeçalhos e páginas a revisar. Não publicar o inventário bruto como índice definitivo: títulos alternativos, subtítulos, cabeçalhos de seção e sinais gráficos exigem validação visual no PDF.
