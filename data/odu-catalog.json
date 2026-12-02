@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "source": "Variantes catalogadas da exportação de WhatsApp enviada pelo responsável pelo projeto; conferência no livro pendente",
+  "publication_rule": "Nenhum registro deste índice está publicado como conteúdo validado. Os nomes servem para localizar candidatos e precisam de revisão editorial.",
+  "items": [
+    {
+      "id": "odiyeku",
+      "name": "Odi + Oyeku",
+      "aliases": [
+        "ODIYEKÚ"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "ofunyeku",
+      "name": "Ofun + Oyeku",
+      "aliases": [
+        "Ofumyeku"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "irososa",
+      "name": "Iroso + Osá",
+      "aliases": [
+        "Irososá"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "ikabara",
+      "name": "Iká + Obàrà (Ika Obara)",
+      "aliases": [
+        "Ikabara"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "ikaobe",
+      "name": "Iká + Ogbe (Ika Ogbe)",
+      "aliases": [
+        "Ikaobe"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "ogbewonrin",
+      "name": "Ogbe + Owonrin",
+      "aliases": [
+        "Ogbewónrin"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "ofunbara",
+      "name": "Ofun + Obara (provisório)",
+      "aliases": [
+        "Ofumbara"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "medium"
+    },
+    {
+      "id": "osafun",
+      "name": "Osá + Ofun (Osáfun)",
+      "aliases": [
+        "Osafum"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "oxeiwori",
+      "name": "Oxe + Iwori",
+      "aliases": [
+        "Oxeiwori"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "oyekufun",
+      "name": "Oyeku + Ofun",
+      "aliases": [
+        "Oyekufun"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "osameji",
+      "name": "Osá Meji (hipótese)",
+      "aliases": [
+        "Osamege"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "medium"
+    },
+    {
+      "id": "ofunowonrin",
+      "name": "Ofun Òwónrín",
+      "aliases": [
+        "Ofumworim",
+        "Ofun Worin",
+        "Ofun Worim"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "ogundabara",
+      "name": "Ogunda + Obara",
+      "aliases": [
+        "Ogundabara"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "osaobe",
+      "name": "Osá + Ogbe (hipótese)",
+      "aliases": [
+        "Osaobe",
+        "Osálogbé"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "medium"
+    },
+    {
+      "id": "irosokaran",
+      "name": "Irosun + Okanran",
+      "aliases": [
+        "Iroso karan",
+        "Irosokanan",
+        "Irosokaran"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "iworimeji",
+      "name": "Iwori Meji (hipótese)",
+      "aliases": [
+        "Iworim mege"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "medium"
+    },
+    {
+      "id": "osabara",
+      "name": "Osá + Obara",
+      "aliases": [
+        "Osabara"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "ogbefun",
+      "name": "Ogbe + Ofun (a conferir no livro)",
+      "aliases": [
+        "Ogbefum",
+        "Ogbefun"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "high"
+    },
+    {
+      "id": "odisá",
+      "name": "Odi + Osá",
+      "aliases": [
+        "Odisá"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "confirmed_by_project_owner"
+    },
+    {
+      "id": "odigbe",
+      "name": "Odigbe",
+      "aliases": [
+        "Obedi"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "confirmed_by_project_owner"
+    },
+    {
+      "id": "ofunlogbe",
+      "name": "Ofunlogbe",
+      "aliases": [
+        "Ofumobe"
+      ],
+      "status": "needs_review",
+      "book_match_status": "to_check",
+      "confidence": "confirmed_by_project_owner"
+    }
+  ]
+}
