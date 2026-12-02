@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="t d">
+<title id="t">Ornamento original DICE IFÁ</title><desc id="d">Composição abstrata de círculos, linhas e formas geométricas em ouro antigo sobre fundo escuro, criada para a identidade visual do projeto.</desc>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#b18a58" stop-opacity=".28"/><stop offset="1" stop-color="#b18a58" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="620" fill="none"/>
+<circle cx="450" cy="310" r="265" fill="url(#g)"/>
+<g fill="none" stroke="#b18a58" stroke-width="2" opacity=".78">
+<circle cx="450" cy="310" r="218"/><circle cx="450" cy="310" r="188" stroke-dasharray="3 12"/>
+<circle cx="450" cy="310" r="140"/><circle cx="450" cy="310" r="86"/>
+<path d="M450 70V550M210 310H690M280 140L620 480M620 140L280 480"/>
+<path d="M450 92l34 34-34 34-34-34zM450 460l34 34-34 34-34-34zM232 310l34-34 34 34-34 34zM600 310l34-34 34 34-34 34z"/>
+<path d="M450 190c-44 38-44 78 0 120 44-42 44-82 0-120z" fill="#b18a58" fill-opacity=".09"/>
+<path d="M450 310c-44 38-44 78 0 120 44-42 44-82 0-120z" fill="#b18a58" fill-opacity=".09"/>
+</g><g fill="#b18a58"><circle cx="450" cy="92" r="5"/><circle cx="450" cy="528" r="5"/><circle cx="232" cy="310" r="5"/><circle cx="668" cy="310" r="5"/></g></svg>
