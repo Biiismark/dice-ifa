@@ -1,0 +1,11 @@
+const clean=s=>String(s||'').replace(/[<>"']/g,' ').replace(/\s+/g,' ').trim().slice(0,120);
+module.exports=async(req,res)=>{
+ res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('Cache-Control','s-maxage=900, stale-while-revalidate=3600');
+ if(req.method!=='GET')return res.status(405).json({error:'Método não permitido'});
+ const term=clean(req.query.term),category=clean(req.query.category||'odu'),lang=clean(req.query.lang||'pt'),aliases=String(req.query.aliases||'').split('|').map(clean).filter(Boolean).slice(0,5);
+ if(term.length<2)return res.status(400).json({error:'Informe um Odù, Itan ou assunto específico.'});
+ if(!process.env.YOUTUBE_API_KEY)return res.status(503).json({error:'Pesquisa audiovisual ainda não configurada.'});
+ const context=category==='itan'?'itan narrativa tradição iorubá Ifá':category==='history'?'história de Ifá tradição iorubá':'Ifá Odù tradição iorubá';
+ const params=new URLSearchParams({part:'snippet',q:[term,...aliases.slice(0,3),context].join(' '),type:'video',maxResults:'12',order:'relevance',relevanceLanguage:lang==='pt'?'pt':'en',regionCode:'BR',videoEmbeddable:'true',safeSearch:'moderate',key:process.env.YOUTUBE_API_KEY});
+ try{const response=await fetch('https://www.googleapis.com/youtube/v3/search?'+params),data=await response.json();if(!response.ok)return res.status(502).json({error:'Falha na consulta ao YouTube.'});const items=(data.items||[]).map(v=>({videoId:v.id.videoId,title:v.snippet.title,channel:v.snippet.channelTitle,description:(v.snippet.description||'').slice(0,500),publishedAt:v.snippet.publishedAt,thumbnail:v.snippet.thumbnails?.medium?.url||v.snippet.thumbnails?.default?.url,url:'https://www.youtube.com/watch?v='+v.id.videoId,embedUrl:'https://www.youtube-nocookie.com/embed/'+v.id.videoId,reviewStatus:'pending_review',reviewRequired:true,matchedTerm:term}));return res.status(200).json({query:params.get('q'),category,items,notice:'Sugestões não verificadas. Conferir conteúdo integral, tradição, relação com o Odù/Itan e qualidade da fonte antes de aprovar.'});}catch{return res.status(500).json({error:'Falha na pesquisa audiovisual.'});}
+};
