@@ -10,8 +10,19 @@ Biblioteca digital mobile-first para consulta dos Odùs, Itans e materiais audio
 - Nenhum vídeo do YouTube é publicado automaticamente: toda sugestão exige revisão.
 - A obra-base é fonte editorial inicial; não misturar outras tradições sem identificar fonte e contexto.
 
-## Stack prevista
-Frontend web responsivo, API serverless na Vercel, PostgreSQL/Auth/Storage via Supabase.
+## Stack
+Frontend web responsivo e API serverless na Vercel; PostgreSQL, Auth, Row Level Security e Storage no Supabase.
+
+### Supabase provisionado
+- Projeto: `dice-ifa`
+- Região: `sa-east-1` (São Paulo)
+- Project ref: `drnwdpvviugtrwqoxlgb`
+- Migrações: `202612020001_initial_schema.sql`, `202612020002_editorial_security_storage.sql`, `202612020003_private_security_helpers.sql`
+- Buckets: `odu-art`, `media-thumbnails`, `private-editorial`
+- Estado inicial: 21 Odù em rascunho, 27 variantes de grafia e 1 fonte bibliográfica. Nada foi publicado automaticamente.
+- O projeto foi conectado à Vercel por `SUPABASE_URL` e `SUPABASE_ANON_KEY`. Chaves administrativas nunca devem ser usadas no navegador.
+
+O projeto `rock-in-rio-2026` foi pausado temporariamente para liberar a cota gratuita da organização; poderá ser retomado no painel Supabase.
 
 ## Desenvolvimento
 `npm install && npm run dev`
