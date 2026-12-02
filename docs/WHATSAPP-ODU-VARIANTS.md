@@ -1,22 +1,30 @@
 # Variantes de Odù identificadas na conversa
 
-O arquivo `data/whatsapp-odu-variants.json` contém grafias de nomes de Odù digitadas na conversa WhatsApp enviada para o projeto. Ele não contém a conversa integral, números, endereços, áudios, imagens ou outros dados pessoais.
+O arquivo `data/whatsapp-odu-variants.json` contém somente grafias de Odù, aliases de busca e evidências resumidas. Não contém a conversa integral, números, endereços, áudios, imagens ou outros dados pessoais.
+
+## Confirmações diretas do responsável pelo projeto (02/12/2026)
+
+- **Odisá** é um Odù confirmado.
+- **Odigbe** é outro Odù confirmado. A grafia anterior **Obedi** deve ser mantida como variante de busca associada a Odigbe, sem associação com Odisá.
+- **Ofumobe** corresponde a **Ofunlogbe**. Preservar ambas as grafias para que a busca encontre o registro.
+
+Essas confirmações documentam a nomenclatura usada no projeto. A conferência da grafia e da localização no livro-base é uma etapa editorial separada.
 
 ## Como interpretar os campos
 
-- `written_forms`: grafia exatamente como aparece na mensagem.
-- `normalized_candidate`: hipótese de normalização para pesquisa, não uma correção definitiva.
-- `additional_forms`: grafias alternativas que apareceram na resposta ou no material mencionado.
-- `confirmation`: resumo curto da sequência de confirmação/correspondência no diálogo.
-- `confidence`: confiança documental da associação, não validação religiosa.
-- `book_match_status`: permanece `to_check` até conferir a forma no PDF-base.
+- `written_forms`: grafia exatamente como apareceu ou foi informada.
+- `normalized_candidate`: nome normalizado para pesquisa.
+- `additional_forms`: grafias alternativas para busca.
+- `confirmation`: resumo curto da confirmação, sem reproduzir mensagens pessoais.
+- `confidence`: grau de confirmação documental da associação.
+- `book_match_status`: permanece `to_check` até conferir a forma e a página no PDF-base.
 
-## Observações que exigem atenção
+## Associações ainda provisórias
 
-- `Obedi` foi pedido junto com `Odisá`; a resposta também contém `Odigbe`, mas a correspondência individual não está explícita. Mantido como não resolvido.
-- `Osamege` foi respondido como `Osá Meji`; não há confirmação textual inequívoca de que são equivalentes.
-- `Osaobe` foi seguido por resposta usando `Osálogbé`; associação provisória.
-- `Ofumbara` e `Osafum` aparecem juntos; a resposta distingue `Ofunbará` e `Osáfun`, mas a sequência não permite atribuir com certeza cada grafia sem confirmação.
-- `Ikabara` e `Ikaobe` foram digitados separadamente na mesma conversa; não devem ser fundidos. A conversa posterior volta a associar `Ikabara` a `Ìká Òbàrà`.
+- **Osamege → Osá Meji**: não há confirmação inequívoca da equivalência.
+- **Osaobe → Osálogbé**: associação provisória.
+- **Ofumbara / Osafum**: aparecem juntos em uma solicitação; manter a atribuição individual sob revisão.
+- **Iworim mege → Iwori Meji**: associação sem confirmação textual explícita.
+- **Ikabara** e **Ikaobe** são registros distintos e não devem ser fundidos.
 
-Áudios e imagens omitidos na exportação podem conter grafias ou confirmações adicionais. Não foram presumidos.
+Áudios e imagens omitidos na exportação podem conter outras grafias ou confirmações. Não foram presumidos.
