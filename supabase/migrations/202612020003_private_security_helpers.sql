@@ -1,0 +1,57 @@
+create schema if not exists private;
+revoke all on schema private from public, anon;
+grant usage on schema private to authenticated;
+create or replace function private.has_editor_role()
+returns boolean language sql stable security definer set search_path = public
+as $$ select exists(select 1 from public.user_roles where user_id=(select auth.uid()) and role in ('admin','editor','reviewer')) $$;
+create or replace function private.has_admin_role()
+returns boolean language sql stable security definer set search_path = public
+as $$ select exists(select 1 from public.user_roles where user_id=(select auth.uid()) and role='admin') $$;
+revoke all on function private.has_editor_role() from public, anon, authenticated;
+revoke all on function private.has_admin_role() from public, anon, authenticated;
+grant execute on function private.has_editor_role() to authenticated;
+grant execute on function private.has_admin_role() to authenticated;
+drop policy if exists "staff read editorial audit" on public.editorial_audit;
+drop policy if exists "staff insert editorial audit" on public.editorial_audit;
+create policy "staff read editorial audit" on public.editorial_audit for select to authenticated using(private.has_editor_role());
+create policy "staff insert editorial audit" on public.editorial_audit for insert to authenticated with check(private.has_editor_role() and actor_id=(select auth.uid()));
+drop policy if exists "staff manage sources" on public.sources;
+drop policy if exists "staff manage source refs" on public.source_references;
+drop policy if exists "staff manage odus" on public.odus;
+drop policy if exists "staff manage aliases" on public.odu_aliases;
+drop policy if exists "staff manage sections" on public.odu_sections;
+drop policy if exists "staff manage itans" on public.itans;
+drop policy if exists "staff manage itan links" on public.odu_itans;
+drop policy if exists "staff manage media" on public.media_assets;
+drop policy if exists "staff manage videos" on public.video_resources;
+drop policy if exists "admin manage roles" on public.user_roles;
+create policy "staff manage sources" on public.sources for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff manage source refs" on public.source_references for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff manage odus" on public.odus for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff manage aliases" on public.odu_aliases for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff manage sections" on public.odu_sections for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff manage itans" on public.itans for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff manage itan links" on public.odu_itans for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff manage media" on public.media_assets for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff manage videos" on public.video_resources for all to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "admin manage roles" on public.user_roles for all to authenticated using(private.has_admin_role()) with check(private.has_admin_role());
+drop policy if exists "staff upload visual assets" on storage.objects;
+drop policy if exists "staff update visual assets" on storage.objects;
+drop policy if exists "staff delete visual assets" on storage.objects;
+create policy "staff upload visual assets" on storage.objects for insert to authenticated with check(bucket_id in ('odu-art','media-thumbnails','private-editorial') and private.has_editor_role());
+create policy "staff update visual assets" on storage.objects for update to authenticated using(private.has_editor_role()) with check(private.has_editor_role());
+create policy "staff delete visual assets" on storage.objects for delete to authenticated using(private.has_admin_role());
+drop policy if exists "own role" on public.user_roles;
+create policy "own role" on public.user_roles for select to authenticated using(user_id=(select auth.uid()));
+drop function if exists public.has_editor_role();
+drop function if exists public.has_admin_role();
+create index if not exists editorial_audit_actor_idx on public.editorial_audit(actor_id);
+create index if not exists itans_source_ref_idx on public.itans(source_reference_id);
+create index if not exists media_source_ref_idx on public.media_assets(source_reference_id);
+create index if not exists aliases_odu_idx on public.odu_aliases(odu_id);
+create index if not exists odu_itans_itan_idx on public.odu_itans(itan_id);
+create index if not exists odu_itans_source_ref_idx on public.odu_itans(source_reference_id);
+create index if not exists sections_source_ref_idx on public.odu_sections(source_reference_id);
+create index if not exists odus_source_ref_idx on public.odus(source_reference_id);
+create index if not exists videos_itan_idx on public.video_resources(itan_id);
+create index if not exists videos_reviewed_by_idx on public.video_resources(reviewed_by);
